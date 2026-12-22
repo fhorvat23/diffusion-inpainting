@@ -1,0 +1,4 @@
+diffusers==0.32.2
+transformers==4.46.3
+safetensors
+pytest
